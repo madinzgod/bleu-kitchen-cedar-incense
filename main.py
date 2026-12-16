@@ -2,15 +2,15 @@
 """Kitchen Bleu: a simple inspired-by perfume recipe in grams."""
 import os
 
-ENTRY = """Kitchen Bleu, 30 g (20% oils). Weigh on a 0.1 g scale into an amber bottle:
-Top: lemon 1.0 g, mint 0.3 g.
-Heart: grapefruit 1.2 g, ginger 0.5 g.
-Base: cedarwood 1.4 g, sandalwood 1.0 g, incense 0.6 g.
+ENTRY = """Kitchen Bleu, 30 g, 20% oils. Weigh on a 0.1 g scale into amber glass:
+Top: lemon 1.2 g, mint 0.2 g.
+Heart: grapefruit 1.4 g, ginger 0.4 g.
+Base: cedarwood 1.5 g, sandalwood 0.9 g, incense 0.4 g.
 Oils 6.0 g + perfumer's alcohol 24.0 g = 30.0 g.
-Mix: base first, swirl; heart next, swirl; top last. Add alcohol in three parts, swirling each time. Cap, shake 30 seconds, label the date.
-Bright, dry citrus-mint opens, grapefruit-ginger warms it, and half the oils are woody base, so it lasts without turning sweet.
-Macerate 14 days dark and cool, shaking daily week one. If cloudy, chill overnight, coffee-filter it, rest 2 days. Wear 2 sprays.
-Patch test: dab a drop of the finished diluted perfume inside your arm, wait 24 hours; skip if it itches, burns or reddens. Keep off eyes/broken skin."""
+Stage 1: base + heart only; cap, rest 24 hours so woods marry grapefruit-ginger. Stage 2: add top, then alcohol in three parts, swirling 20 seconds each. Label date.
+Bright lemon-mint flash, dry grapefruit heart, cedar-sandalwood trail, incense only for depth: never sweet, never smoky.
+Macerate 21 days dark/cool; shake daily week one, twice weekly after. Strip-test days 7, 14, 21. If cloudy: chill overnight, coffee-filter, rest 48 hours. Wear 2 sprays.
+Patch test: dab finished diluted perfume inside arm, wait 24 hours; skip if it itches, burns or reddens. Keep off eyes/broken skin."""
 
 
 def main() -> None:
