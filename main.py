@@ -7,10 +7,10 @@ Top: lemon 1.2 g, mint 0.2 g.
 Heart: grapefruit 1.4 g, ginger 0.4 g.
 Base: cedarwood 1.5 g, sandalwood 0.9 g, incense 0.4 g.
 Oils 6.0 g + perfumer's alcohol 24.0 g = 30.0 g.
-Stage 1: base + heart only; cap, rest 24 hours so woods marry grapefruit-ginger. Stage 2: add top, then alcohol in three parts, swirling 20 seconds each. Label date.
-Bright lemon-mint flash, dry grapefruit heart, cedar-sandalwood trail, incense only for depth: never sweet, never smoky.
-Macerate 21 days dark/cool; shake daily week one, twice weekly after. Strip-test days 7, 14, 21. If cloudy: chill overnight, coffee-filter, rest 48 hours. Wear 2 sprays.
-Patch test: dab finished diluted perfume inside arm, wait 24 hours; skip if it itches, burns or reddens. Keep off eyes/broken skin."""
+Stage 1: base + heart only; cap, rest 24 h so woods marry grapefruit-ginger. Stage 2: add top, then alcohol in three parts, swirling 20 s each. Label date.
+Bright lemon-mint, dry grapefruit heart, cedar-sandalwood trail, incense for depth only: never sweet or smoky.
+Macerate 21 days dark/cool; shake daily week one, twice weekly after. Strip-test days 7/14/21. If cloudy: chill overnight, coffee-filter, rest 48 h. Wear 2 sprays.
+Patch test: dab finished perfume inside arm, wait 24 h; skip if it itches, burns or reddens. Keep off eyes/broken skin."""
 
 
 def main() -> None:
