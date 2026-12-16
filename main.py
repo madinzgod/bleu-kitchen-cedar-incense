@@ -8,7 +8,7 @@ import os
 
 ENTRY = """Bleu Kitchen 30.0 g, 20% oils: citrus over cedar-incense
 Oils 6.0 g: grapefruit 1.1, lemon 0.9, mint 0.3, ginger 0.5, cedarwood 1.4, sandalwood 1.2, incense 0.6; perfumer's alcohol 24.0 g.
-Balance: citrus 1/3 of oils, bright; mint/ginger low, cooling, never medicinal; woods+incense over half, so the dry base lasts.
+Balance: citrus 1/3 of oils, bright; mint/ginger low, cooling, not medicinal; woods+incense over half, so the dry base lasts.
 Mix: tare amber bottle (0.1 g scale). Base first (cedarwood, sandalwood, incense), swirl, ginger/mint next, citrus last; rest oils 24 h to marry. Alcohol in three parts, swirling each time; cap, shake 30 s, label date.
 Macerate 14 days dark/cool, shake daily week one. Chill 24 h, coffee-filter if cloudy, decant, rest 48 h. Strip-test days 7/14: fresh citrus, then woody dry-down.
 Safety: patch-test inside elbow 24 h; skip if it itches, burns or reddens; keep off broken skin/eyes."""
