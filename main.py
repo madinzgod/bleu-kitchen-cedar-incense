@@ -11,7 +11,7 @@ Oils 6.0 g: grapefruit 1.1, lemon 0.9, mint 0.3, ginger 0.5, cedarwood 1.3, sand
 Balance: citrus 1/3 of oils, bright; mint/ginger low, cooling, not medicinal; woods+incense over half: dry base lasts.
 Mix: tare amber bottle (0.1 g scale). Base first (cedarwood, sandalwood, incense), swirl, ginger/mint next, citrus last; rest oils 24 h. Alcohol in three parts, swirling each time; cap, shake 30 s, label date.
 Macerate 14 days dark/cool (never warm or wet), shake daily week one. Chill 24 h, coffee-filter if cloudy, decant, rest 48 h. Strip-test days 7/14: citrus, then smoky-woody dry-down.
-Safety: patch-test inside elbow 24 h; skip if it itches, burns or reddens; keep off broken skin/eyes."""
+Safety: patch-test inside elbow 24 h; skip if itches, burns or reddens; keep off broken skin/eyes."""
 
 
 def main() -> None:
