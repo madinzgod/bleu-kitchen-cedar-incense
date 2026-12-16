@@ -1,17 +1,16 @@
 #!/usr/bin/env python3
-"""Bleu Kitchen: an original inspired-by recipe in grams.
-
-Writes the competition entry (entry.txt, 1-800 characters) to
-/output/entry.txt, falling back to ./output for local runs.
-"""
+"""Kitchen Bleu: a simple inspired-by perfume recipe in grams."""
 import os
 
-ENTRY = """Bleu Kitchen 30 g, 20% oils: citrus over cedar-incense
-Oils 6.0 g: grapefruit 1.1, lemon 0.9, mint 0.3, ginger 0.5, cedarwood 1.3, sandalwood 1.2, incense 0.7; perfumer's alcohol 24.0 g.
-Balance: citrus 1/3 of oils, grapefruit-led so dry not sweet; mint/ginger low, cooling; sandalwood softens incense; woods+incense over half, lasting.
-Mix: tare amber bottle (0.1 g scale). Base first, swirl, ginger/mint next, citrus last; rest oils 24 h. Alcohol in three parts, swirling each time; cap, shake 30 s, label date.
-Macerate 14 days dark/cool (never warm/wet), shake daily week one. Chill 24 h, filter if cloudy, decant, rest 48 h. Strip-test days 7/14: citrus, then smoky-woody dry-down. Wear 2 sprays.
-Safety: patch-test inside elbow 24 h; skip if itches/burns/reddens; keep off broken skin/eyes."""
+ENTRY = """Kitchen Bleu, 30 g (20% oils). Weigh on a 0.1 g scale into an amber bottle:
+Top: lemon 1.0 g, mint 0.3 g.
+Heart: grapefruit 1.2 g, ginger 0.5 g.
+Base: cedarwood 1.4 g, sandalwood 1.0 g, incense 0.6 g.
+Oils 6.0 g + perfumer's alcohol 24.0 g = 30.0 g.
+Mix: base first, swirl; heart next, swirl; top last. Add alcohol in three parts, swirling each time. Cap, shake 30 seconds, label the date.
+Bright, dry citrus-mint opens, grapefruit-ginger warms it, and half the oils are woody base, so it lasts without turning sweet.
+Macerate 14 days dark and cool, shaking daily week one. If cloudy, chill overnight, coffee-filter it, rest 2 days. Wear 2 sprays.
+Patch test: dab a drop of the finished diluted perfume inside your arm, wait 24 hours; skip if it itches, burns or reddens. Keep off eyes/broken skin."""
 
 
 def main() -> None:
